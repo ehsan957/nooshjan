@@ -166,7 +166,7 @@
 <div dir="ltr">
 
 ```bash
-git clone https://github.com/<your-username>/nooshjan.git
+git clone https://github.com/ehsan957/nooshjan.git
 cd nooshjan
 composer install
 npm install
