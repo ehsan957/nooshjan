@@ -1,0 +1,12 @@
+{
+  "name": "نوش‌جان – غذای خانگی",
+  "short_name": "نوش‌جان",
+  "description": "سفارش غذای خانگی از آشپزخانهٔ همسایه",
+  "dir": "rtl",
+  "lang": "fa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf8f3",
+  "theme_color": "#f0570f",
+  "icons": [{ "src": "/images/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
